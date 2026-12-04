@@ -1,0 +1,129 @@
+body {
+    background-image: url(Bg.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    min-height: 100vh;
+}
+
+.madeBy {
+    color: #c6e0f1;
+    text-shadow: 1px 1px 2px black, 0 0 1em blue, 0 0 0.2em blue;
+    margin-left: 305px;
+}
+
+.top {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: clamp(2rem, 5vw, 50px);
+    margin-left: 30px;
+    color: #c6e0f1;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+.bottom {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: clamp(1rem, 2vw, 20px);
+    color: #F2F2F2;
+    max-width: 50ch;
+    margin-left: 50px;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+.button {
+    display: flex;
+    padding: 50px 150px;
+    margin-left: 60px;
+    margin-top: 50px;
+    color: #F2F2F2;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: clamp(1.2rem, 3vw, 45px);
+    border-radius: 12px;
+    background-image: url(butGrad.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+    transition: all 0.5s;
+}
+.button:hover {
+    box-shadow: 0 0 15px rgba(230, 232, 233, 0.3);
+}
+.text {
+    color: #c6e0f1;
+    display: flex;
+    margin-left: 220px;
+    margin-top: 40px;
+    text-shadow: 1px 1px 2px black, 0 0 1em blue, 0 0 0.2em blue;
+}
+* {
+    box-sizing: border-box;
+}
+.container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: fixed;
+    opacity: 0;
+    pointer-events: none;
+    top: 0;
+    left: 0;
+    height: 100vh;
+    width: 100vw;
+    transition: opacity 0.3s ease;
+}
+.container.show{
+    background-color: rgba(0, 0, 0, 0.2);
+    opacity: 1;
+    pointer-events: auto;
+}
+.popUp{
+
+    position: relative;
+    width: 600px;
+    border-radius: 25px;
+    max-width: 100%;
+    padding: 80px 50px;
+
+    background-image: url(asd.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+
+     box-shadow: 
+    /* 1. Top-left internal highlight (Light source) */
+    inset 2px 2px 2px rgba(68, 67, 67, 0.6), 
+    /* 2. Bottom-right internal shadow (Inner depth) */
+    inset -2px -2px 2px rgba(0, 0, 0, 0.4), 
+    /* 3. Outer drop shadow (Raises the element off the background) */
+    0px 4px 6px rgba(0, 0, 0, 0.3);
+}
+.close {
+    position: relative;
+    left: 50%;
+    top: 30px;
+    transform: translate(-50%);
+
+    border-radius: 25px;
+    color: #F2F2F2;
+    background-color: rgb(74, 75, 77);
+    transition: 0.5s;
+
+    padding: 12px;
+}
+.close:hover {
+    box-shadow: 0 0 15px rgba(230, 232, 233, 0.3);
+}
+
+.ranQuo {
+    font-size: 2rem;
+    line-height: 1.4;
+    text-align: center;
+    color: #F2F2F2;
+    text-shadow: 1px 1px 2px black, 0 0 1em rgb(0, 0, 0), 0 0 0.2em rgb(0, 0, 0);
+}
+
+.texQ {
+    color: #c6e0f1;
+    position: relative;
+    display: flex;
+    left: 48%;
+    bottom: 30px;
+    transform: scale(1.5);
+     text-shadow: 1px 1px 2px rgb(155, 189, 221), 0 0 1em rgb(95, 138, 202), 0 0 0.2em rgb(63, 98, 138);
+}
